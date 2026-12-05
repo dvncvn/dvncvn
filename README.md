@@ -1,12 +1,9 @@
-# Simon Duncan
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="simon duncan" src="assets/header-light.svg" width="100%">
+</picture>
 
-Staff product designer focused on complex systems and developer tools.
+product designer at [render](https://render.com) — dev tools, data, ai.  
+make music and small generative things on the side.
 
-I work on turning technically powerful platforms into experiences that feel clear, intentional, and calm under pressure. Strong bias toward solid mental models, opinionated defaults, and shipping real things.
-
-Currently designing data and AI platform experiences.
-
-Outside of work I make music and mess with sound, texture, and generative ideas.
-
-📍 Madison, WI, US • US/UK Citizen  
-🔗 Portfolio: www.simonduncan.co
+madison, wi · [simonduncan.co](https://simonduncan.co)
